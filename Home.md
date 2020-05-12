@@ -1,1 +1,1 @@
-Welcome to the butter_bot wiki!
+Please read the pages below/on the right.
