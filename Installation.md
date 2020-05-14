@@ -19,11 +19,13 @@ cd butter_bot/sources
 chmod +x run status kill
 ```
 
-4. Specify Telegram Bot account Token (get it from @BotFather) in "constants.py" file:
+4. Copy `secrets.example.py` to `secrets.py` and specify Telegram Bot account Token (get it from @BotFather) in `secrets.py`:
 ```
 Change 'TOKEN' : 'XXXXXXXXX:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'
 ```
 5. Edit `OWNER` and `OWNER_NAME` to match your account details!
+
+6. I need to use telethon if you want to use full log protection. Checking validity of invite links is only possible via telegrams user API. Fill `API_ID` and `API_HASH` from [my.telegram.org](https://my.telegram.org) and your `API_NAME`(_display name_) into `secrets.py`. Run `generate_session.py` one time to generate a session. 
 
 ### Usage:
 
