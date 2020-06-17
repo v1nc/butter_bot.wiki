@@ -6,7 +6,9 @@
 
 4. Invite me into your group again.
 
-5. Use `/connect group_id` in our private chat to configure your group settings in private
+5. Grant me admin permissions.
 
-6. Check `/commands` to learn how to configure group settings
+6. Use `/connect group_id` in our private chat to configure your group settings in private
+
+7. Check `/commands` to learn how to configure group settings
 
